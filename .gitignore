@@ -1,0 +1,8 @@
+node_modules/
+.env
+data/
+*.log
+.DS_Store
+POSTMAN.md
+token.txt
+README.md
